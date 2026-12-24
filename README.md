@@ -1,0 +1,1 @@
+# b15-ruthik-pharma-medallion-lakehouse
